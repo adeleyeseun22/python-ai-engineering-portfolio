@@ -1,0 +1,58 @@
+---
+title: "AI Training Data Pipeline"
+publishedAt: "2026-05-28"
+summary: "A Python ETL pipeline for cleaning, validating, deduplicating, and exporting AI training datasets in CSV and JSONL formats."
+images:
+  - "/images/projects/python-ai/ai-training-data-pipeline.svg"
+team:
+  - name: "Oluwaseun Adeleye"
+    role: "AI Data Engineer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://github.com/adeleyeseun22"
+link: "https://github.com/adeleyeseun22/ai-training-data-pipeline"
+---
+
+## Overview
+
+AI Training Data Pipeline is a Python ETL project that transforms raw training data into clean, validated, machine-learning-ready outputs.
+
+## Problem
+
+Raw AI training datasets often contain missing IDs, duplicate records, missing text, invalid labels, invalid split values, and inconsistent formatting.
+
+## Solution
+
+I built a pipeline that loads raw CSV data, validates required fields, cleans and normalizes records, separates rejected rows, and exports clean datasets in CSV and JSONL formats.
+
+## Key Features
+
+- Raw CSV ingestion
+- Required column validation
+- Text cleaning and trimming
+- Label normalization
+- Dataset split normalization
+- Duplicate detection
+- Rejected-record export
+- Clean CSV and JSONL export
+- JSON pipeline summary
+
+## Technical Implementation
+
+- Pandas for cleaning and transformation
+- Pydantic for validation and configuration
+- Typer and Rich for CLI workflows
+- JSONL export for model-training compatibility
+- Pytest for pipeline tests
+- GitHub Actions CI
+
+## Engineering Signals
+
+- ETL architecture
+- Rejected-record audit trail
+- Machine-learning-ready export format
+- Automated tests
+- Clear documentation
+
+## Outcome
+
+This project demonstrates practical AI data engineering and the ability to turn raw datasets into clean, auditable, model-ready assets.

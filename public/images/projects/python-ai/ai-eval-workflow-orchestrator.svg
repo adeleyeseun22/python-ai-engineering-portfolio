@@ -1,0 +1,16 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1600" height="900" fill="#1F0712"/>
+<circle cx="1220" cy="170" r="360" fill="#E11D48" opacity=".22"/>
+<rect x="120" y="110" width="1360" height="680" rx="48" fill="#2A1020" stroke="#881337"/>
+<text x="170" y="220" fill="#FDA4AF" font-family="Arial" font-size="32" font-weight="700">WORKFLOW ORCHESTRATION</text>
+<text x="170" y="320" fill="#FFF1F2" font-family="Arial" font-size="82" font-weight="800">AI Eval Orchestrator</text>
+<text x="170" y="390" fill="#FECDD3" font-family="Arial" font-size="30">Jobs • state tracking • retries • workflow summaries</text>
+<rect x="180" y="520" width="250" height="110" rx="28" fill="#4C0519" stroke="#FB7185"/>
+<rect x="520" y="520" width="250" height="110" rx="28" fill="#4C0519" stroke="#FB7185"/>
+<rect x="860" y="520" width="250" height="110" rx="28" fill="#4C0519" stroke="#FB7185"/>
+<rect x="1200" y="520" width="250" height="110" rx="28" fill="#4C0519" stroke="#FB7185"/>
+<text x="230" y="588" fill="#FFF1F2" font-family="Arial" font-size="30" font-weight="700">Pending</text>
+<text x="580" y="588" fill="#FFF1F2" font-family="Arial" font-size="30" font-weight="700">Running</text>
+<text x="900" y="588" fill="#FFF1F2" font-family="Arial" font-size="30" font-weight="700">Complete</text>
+<text x="1260" y="588" fill="#FFF1F2" font-family="Arial" font-size="30" font-weight="700">Retry</text>
+</svg>

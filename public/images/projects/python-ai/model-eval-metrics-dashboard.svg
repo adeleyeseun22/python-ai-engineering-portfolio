@@ -1,0 +1,17 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1600" height="900" fill="#020617"/>
+<circle cx="1240" cy="190" r="360" fill="#64748B" opacity=".24"/>
+<rect x="120" y="110" width="1360" height="680" rx="48" fill="#0F172A" stroke="#334155"/>
+<text x="170" y="220" fill="#CBD5E1" font-family="Arial" font-size="32" font-weight="700">MODEL EVALUATION METRICS</text>
+<text x="170" y="320" fill="#F8FAFC" font-family="Arial" font-size="82" font-weight="800">Dashboard</text>
+<text x="170" y="390" fill="#CBD5E1" font-family="Arial" font-size="30">Pass rates • failure patterns • runtime metrics • model comparison</text>
+<rect x="180" y="500" width="300" height="170" rx="28" fill="#020617" stroke="#475569"/>
+<rect x="530" y="500" width="420" height="170" rx="28" fill="#020617" stroke="#475569"/>
+<rect x="1000" y="500" width="420" height="170" rx="28" fill="#020617" stroke="#475569"/>
+<rect x="220" y="610" width="60" height="30" rx="8" fill="#22D3EE"/>
+<rect x="300" y="560" width="60" height="80" rx="8" fill="#38BDF8"/>
+<rect x="380" y="530" width="60" height="110" rx="8" fill="#818CF8"/>
+<polyline points="570,625 650,585 730,610 810,545 900,560" fill="none" stroke="#22D3EE" stroke-width="10" stroke-linecap="round"/>
+<circle cx="1100" cy="585" r="65" fill="#22D3EE" opacity=".9"/>
+<circle cx="1265" cy="585" r="65" fill="#818CF8" opacity=".9"/>
+</svg>

@@ -1,0 +1,57 @@
+---
+title: "AI Evaluation Workflow Orchestrator"
+publishedAt: "2026-05-27"
+summary: "A Python workflow orchestration system for creating, running, retrying, and tracking AI evaluation and data processing jobs."
+images:
+  - "/images/projects/python-ai/ai-eval-workflow-orchestrator.svg"
+team:
+  - name: "Oluwaseun Adeleye"
+    role: "Workflow Engineer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://github.com/adeleyeseun22"
+link: "https://github.com/adeleyeseun22/ai-eval-workflow-orchestrator"
+---
+
+## Overview
+
+AI Evaluation Workflow Orchestrator is a lightweight Python system for creating, running, retrying, and tracking AI evaluation and data processing jobs.
+
+## Problem
+
+AI evaluation and data processing workflows need job scheduling, state tracking, retry handling, result storage, and summary reporting.
+
+## Solution
+
+I built a workflow orchestrator that stores jobs in SQLite, tracks status changes, runs pending jobs, retries failed jobs, and generates workflow summaries.
+
+## Key Features
+
+- Create workflow jobs from CLI
+- Store jobs in SQLite
+- Track pending, running, completed, and failed jobs
+- Store JSON payloads and results
+- Run pending jobs
+- Retry failed jobs with retry limits
+- Track attempts and last errors
+- Generate workflow summaries
+
+## Technical Implementation
+
+- SQLModel and SQLite for persistent job storage
+- Pydantic for typed payload and result models
+- Typer for CLI commands
+- JSON payload handling
+- Pytest for workflow behavior tests
+- GitHub Actions CI
+
+## Engineering Signals
+
+- Stateful workflow system
+- Retry and reliability pattern
+- Persistent job tracking
+- CLI-first infrastructure design
+- Automated tests
+
+## Outcome
+
+This project demonstrates infrastructure-style Python engineering for AI evaluation teams that need reliable and trackable workflow execution.

@@ -1,0 +1,58 @@
+---
+title: "AI Data Quality Validator"
+publishedAt: "2026-05-31"
+summary: "A production-style Python CLI for validating AI annotation datasets and generating model-training readiness reports."
+images:
+  - "/images/projects/python-ai/ai-data-quality-validator.svg"
+team:
+  - name: "Oluwaseun Adeleye"
+    role: "Python CLI Engineer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://github.com/adeleyeseun22"
+link: "https://github.com/adeleyeseun22/ai-data-quality-validator"
+---
+
+## Overview
+
+AI Data Quality Validator is a Python command-line tool for checking annotation datasets before they are used in model training workflows. It validates CSV exports, detects common annotation quality issues, and produces structured readiness reports.
+
+## Problem
+
+AI annotation exports often contain missing text, duplicate task IDs, invalid labels, low-confidence records, pending records, rejected records, and inconsistent review statuses. Without a validation layer, these issues can flow directly into model training datasets.
+
+## Solution
+
+I built a Python CLI that loads annotation CSV files, checks them against configurable validation rules, flags problematic records, and exports clean quality reports for technical review.
+
+## Key Features
+
+- Required column validation
+- Duplicate task ID detection
+- Missing text detection
+- Invalid label checks
+- Low-confidence record flagging
+- Pending and rejected record reporting
+- JSON, CSV, and text quality reports
+- Annotator-level quality score export
+
+## Technical Implementation
+
+- Pandas for dataset loading, filtering, and aggregation
+- Pydantic for structured configuration and validation rules
+- Typer for the command-line interface
+- Rich for readable terminal output
+- Pytest for automated test coverage
+- GitHub Actions for CI
+
+## Engineering Signals
+
+- Production-style project structure
+- Automated tests
+- CI badge
+- Version tag
+- Clear README
+- Multiple report outputs
+
+## Outcome
+
+This project demonstrates practical Python engineering for AI annotation quality control and model-training readiness workflows.

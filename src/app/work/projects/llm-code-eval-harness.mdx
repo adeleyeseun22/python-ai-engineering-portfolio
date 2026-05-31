@@ -1,0 +1,57 @@
+---
+title: "LLM Code Evaluation Harness"
+publishedAt: "2026-05-29"
+summary: "A Python evaluation harness for testing AI-generated code against benchmark tasks, unit tests, execution timeouts, and structured scoring reports."
+images:
+  - "/images/projects/python-ai/llm-code-eval-harness.svg"
+team:
+  - name: "Oluwaseun Adeleye"
+    role: "Evaluation Tooling Engineer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://github.com/adeleyeseun22"
+link: "https://github.com/adeleyeseun22/llm-code-eval-harness"
+---
+
+## Overview
+
+LLM Code Evaluation Harness is a Python CLI tool for evaluating AI-generated code against benchmark programming tasks and task-specific tests.
+
+## Problem
+
+AI-generated code needs consistent evaluation, but manual review is slow and weak at capturing execution failures, runtime errors, and repeated failure patterns.
+
+## Solution
+
+I built an evaluation harness that loads benchmark tasks and model submissions, executes submitted Python code against tests, applies timeout protection, classifies failure types, and exports reports.
+
+## Key Features
+
+- Benchmark task loading
+- AI-generated submission loading
+- Task-specific unit test execution
+- Timeout protection
+- Pass/fail scoring
+- Runtime error capture
+- Failure type classification
+- JSON and CSV report export
+
+## Technical Implementation
+
+- Pydantic models for benchmark and result schemas
+- Typer CLI for repeatable evaluation runs
+- Timeout handling for unsafe or infinite-running code
+- Rich output for readable terminal feedback
+- Pytest for automated tests
+- GitHub Actions CI
+
+## Engineering Signals
+
+- Evaluation infrastructure pattern
+- Failure classification logic
+- Timeout safety
+- Structured reports
+- Automated tests
+
+## Outcome
+
+This project demonstrates AI evaluation infrastructure skills for benchmarking, model assessment, code execution safety, and structured reporting.
